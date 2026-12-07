@@ -21,5 +21,6 @@
 	ff = false
 [pull]
     rebase = false
+	ff = true
 [github]
     user = marcelino-m
