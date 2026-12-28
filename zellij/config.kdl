@@ -171,25 +171,35 @@ keybinds clear-defaults=true {
         bind "Alt j" { MoveFocus "down"; }
         bind "Alt k" { MoveFocus "up"; }
         bind "Alt l" { MoveFocusOrTab "right"; }
-        bind "Alt o" { MoveTab "right"; }
         bind "Alt Shift p" { ToggleGroupMarking; }
-        // With KKP the pane gets Alt+, (no Shift); send M-< / M-> / M-? / M-: explicitly
+        // zellij drops Shift from Alt+symbol (M-% arrives as M-5); send the symbol (US layout)
         bind "Alt Shift ," { Write 27 60; }
         bind "Alt Shift ." { Write 27 62; }
         bind "Alt Shift /" { Write 27 63; }
         bind "Alt Shift ;" { Write 27 58; }
+        bind "Alt Shift `" { Write 27 126; } // M-~
+        bind "Alt Shift 1" { Write 27 33; } // M-!
+        bind "Alt Shift 2" { Write 27 64; } // M-@
+        bind "Alt Shift 3" { Write 27 35; } // M-#
+        bind "Alt Shift 4" { Write 27 36; } // M-$
+        bind "Alt Shift 5" { Write 27 37; } // M-%
+        bind "Alt Shift 6" { Write 27 94; } // M-^
+        bind "Alt Shift 7" { Write 27 38; } // M-&
+        bind "Alt Shift 8" { Write 27 42; } // M-*
+        bind "Alt Shift 9" { Write 27 40; } // M-(
+        bind "Alt Shift 0" { Write 27 41; } // M-)
+        bind "Alt Shift -" { Write 27 95; } // M-_
+        bind "Alt Shift [" { Write 27 123; } // M-{
+        bind "Alt Shift ]" { Write 27 125; } // M-}
+        bind "Alt Shift \\" { Write 27 124; } // M-|
+        bind "Alt Shift '" { Write 27 34; } // M-"
         // Ctrl+shifted symbols are dropped; send them as CSI <codepoint>;5u
         // (kkp in Emacs reads them as C-*, C-<, C->, C-?, C-:)
         bind "Ctrl Shift 8" { Write 27 91 52 50 59 53 117; }
-        bind "Ctrl *" { Write 27 91 52 50 59 53 117; }
         bind "Ctrl Shift ," { Write 27 91 54 48 59 53 117; }
-        bind "Ctrl <" { Write 27 91 54 48 59 53 117; }
         bind "Ctrl Shift ." { Write 27 91 54 50 59 53 117; }
-        bind "Ctrl >" { Write 27 91 54 50 59 53 117; }
         bind "Ctrl Shift /" { Write 27 91 54 51 59 53 117; }
-        bind "Ctrl ?" { Write 27 91 54 51 59 53 117; }
         bind "Ctrl Shift ;" { Write 27 91 53 56 59 53 117; }
-        bind "Ctrl :" { Write 27 91 53 56 59 53 117; }
     }
     shared_except "locked" "renametab" "renamepane" {
         bind "Ctrl z" { SwitchToMode "locked"; }
