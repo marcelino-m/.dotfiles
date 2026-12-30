@@ -26,6 +26,11 @@ config.keys = {
     mods = 'SUPER',
     action = wezterm.action.DisableDefaultAssignment,
   },
+  {
+    key = 't',
+    mods = 'SUPER',
+    action = wezterm.action.DisableDefaultAssignment,
+  },
   -- Free C-* (default: ActivateTab(7))
   { key = '*', mods = 'CTRL', action = wezterm.action.DisableDefaultAssignment },
   { key = '*', mods = 'SHIFT|CTRL', action = wezterm.action.DisableDefaultAssignment },
