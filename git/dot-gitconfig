@@ -1,6 +1,8 @@
 [user]
     name  = Marcelo M. A.
     email = ma.munoz.araya@gmail.com
+[core]
+    pager = less -F
 [alias]
     s  = status --untracked-files=normal
     sa = status --untracked-files=all
